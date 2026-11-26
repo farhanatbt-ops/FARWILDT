@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<meta name="description" content="FARWILD – sepatu hiking untuk kamu yang selalu mencari lebih jauh dari batas. Go beyond the wild.">
+<title>FARWILD – Go Beyond the Wild</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;1,800;1,900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#16140f;--bg2:#1f1c15;--ink:#ece6d6;--mute:#a79f8b;--line:#3a3629;--acc:#b7a984;--accink:#16140f;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#eee9dc;--bg2:#e2dccb;--ink:#1c1a14;--mute:#5d5646;--line:#c4bca5;--acc:#3b3626;--accink:#eee9dc}}
+:root[data-theme="light"]{--bg:#eee9dc;--bg2:#e2dccb;--ink:#1c1a14;--mute:#5d5646;--line:#c4bca5;--acc:#3b3626;--accink:#eee9dc}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 Barlow,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-style:italic;font-weight:900;line-height:.95;margin:0;text-transform:uppercase}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font:italic 900 26px "Barlow Condensed",sans-serif;letter-spacing:.08em}
+.brand svg{width:34px;height:30px}
+nav{display:flex;gap:26px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--acc);color:var(--accink);padding:15px 30px;border-radius:999px;text-decoration:none;font:italic 800 21px "Barlow Condensed",sans-serif;letter-spacing:.04em;text-transform:uppercase}
+.btn.o{background:none;color:var(--ink);border:1.5px solid var(--ink)}
+.hero{position:relative;overflow:hidden;padding:96px 0 120px;border-bottom:1px solid var(--line)}
+.hero svg.ridge{position:absolute;left:0;right:0;bottom:0;width:100%;height:46%;color:var(--bg2)}
+.hero .wrap{position:relative}
+.tag{font-size:14px;letter-spacing:.42em;color:var(--mute);margin:0 0 28px;text-transform:uppercase}
+h1{font-size:clamp(60px,11vw,148px)}
+.lead{max-width:46ch;margin:28px 0 36px;padding-left:18px;border-left:2px solid var(--acc);color:var(--mute);font-size:19px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+section{padding:96px 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(40px,6vw,72px);margin-bottom:24px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+p{margin:0 0 16px;max-width:62ch}.m{color:var(--mute)}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:48px;border:1px solid var(--line)}
+.feat div{padding:34px 28px;border-right:1px solid var(--line)}.feat div:last-child{border:0}
+.feat svg{width:54px;height:54px;margin-bottom:18px;color:var(--acc)}
+h3{font-size:30px;margin-bottom:8px}
+.chars{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:40px}
+.chars div{border-top:3px solid var(--acc);padding-top:18px}
+.chars p{font-size:15.5px;color:var(--mute)}
+.alt{background:var(--bg2)}
+.logo{background:#16140f;color:#ece6d6;border-radius:6px;padding:56px 24px;text-align:center}
+.logo svg{width:150px;margin:0 auto 12px;display:block}
+.logo b{display:block;font:italic 900 52px "Barlow Condensed",sans-serif;letter-spacing:.16em}
+.logo small{letter-spacing:.5em;font-size:12px;color:#a79f8b}
+.icons{display:flex;gap:16px;margin-top:16px}
+.icons div{flex:1;background:#16140f;color:#ece6d6;border-radius:6px;padding:26px;display:grid;place-items:center}
+.icons svg{width:46px}
+.poster{width:100%;max-width:460px;border-radius:6px;display:block;margin-left:auto}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:40px;border:1px solid var(--line)}
+.info div{padding:28px;border-right:1px solid var(--line)}.info div:last-child{border:0}
+.info b{display:block;font:italic 800 22px "Barlow Condensed",sans-serif;text-transform:uppercase;margin-bottom:4px}
+footer{padding:44px 0;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:820px){nav{display:none}.two,.feat,.chars,.info{grid-template-columns:1fr}.feat div,.info div{border-right:0;border-bottom:1px solid var(--line)}.poster{margin:0 auto}.chars{gap:24px}section{padding:68px 0}.hero{padding:64px 0 90px}}
+@media(prefers-reduced-motion:no-preference){.hero h1{animation:up .9s cubic-bezier(.2,.7,.2,1) both}@keyframes up{from{opacity:0;transform:translateY(28px)}}}
+.mk{display:inline-block;background:currentColor;-webkit-mask:center/contain no-repeat;mask:center/contain no-repeat;vertical-align:middle}
+.mk.icon{aspect-ratio:1.6552;-webkit-mask-image:url(assets/logo-icon.png);mask-image:url(assets/logo-icon.png)}
+.mk.word{aspect-ratio:9.1750;-webkit-mask-image:url(assets/logo-wordmark.png);mask-image:url(assets/logo-wordmark.png)}
+.mk.lock{aspect-ratio:1.7644;-webkit-mask-image:url(assets/logo-lockup.png);mask-image:url(assets/logo-lockup.png)}
+.brand .icon{height:30px}.brand .word{height:17px}
+.logo .lock{width:min(360px,100%);display:block;margin:0 auto}
+.icons .icon{width:84px}.icons div:last-child .icon{width:44px}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+<a class="brand" href="#top" aria-label="FARWILD"><i class="mk icon"></i><i class="mk word"></i></a>
+<nav><a href="#keunggulan">Keunggulan</a><a href="#cerita">Cerita</a><a href="#karakter">Karakter</a><a href="#identitas">Identitas</a><a href="#kontak">Kontak</a></nav>
+<a class="btn" href="#kontak" style="padding:9px 22px;font-size:17px">Shop now</a>
+</div></header>
+
+<main id="top">
+<div class="hero">
+<svg class="ridge" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 400V260l170-90 120 70 190-170 150 130 120-80 200 190 250-110v200z"/></svg>
+<div class="wrap">
+<p class="tag">Go beyond the wild.</p>
+<h1>Step further,<br>live bolder.</h1>
+<p class="lead">Sepatu hiking dari FARWILD, untuk kamu yang selalu mencari lebih jauh dari batas.</p>
+<div class="cta"><a class="btn" href="#kontak">Shop now ›</a><a class="btn o" href="#cerita">Kenali FARWILD</a></div>
+</div></div>
+
+<section id="keunggulan"><div class="wrap">
+<h2>Dibuat untuk jalur yang tidak rata</h2>
+<p class="m">Tiga hal yang kami jaga di setiap pasang sepatu FARWILD.</p>
+<div class="feat">
+<div><svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="30" cy="30" r="27"/><path d="M12 42l12-18 7 9 6-8 11 17z"/></svg><h3>Superior grip</h3><p class="m">Cengkeraman kuat di batu, tanah, dan tanjakan licin.</p></div>
+<div><svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="30" cy="30" r="27"/><path d="M42 16C28 16 20 26 18 42c14-1 24-9 24-26zM18 42l14-14"/></svg><h3>Lightweight design</h3><p class="m">Ringan di kaki, nyaman untuk perjalanan panjang.</p></div>
+<div><svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="30" cy="30" r="27"/><path d="M30 14l13 5v10c0 9-6 14-13 17-7-3-13-8-13-17V19zM24 30l5 5 8-9"/></svg><h3>Durable material</h3><p class="m">Material tahan lama untuk dipakai dari pendakian ke pendakian.</p></div>
+</div></div></section>
+
+<section id="cerita" class="alt"><div class="wrap two">
+<div><h2>Born for the wild</h2></div>
+<div>
+<p>FARWILD adalah merek sepatu hiking untuk pendaki pemula hingga berpengalaman, traveler, dan pencinta aktivitas outdoor berusia 18–35 tahun.</p>
+<p class="m"><b style="color:var(--ink)">FAR</b> diambil dari nama Farhana, pendiri merek ini. <b style="color:var(--ink)">WILD</b> mewakili alam liar, kebebasan, dan semangat petualangan. Digabung, nama ini singkat, mudah diingat, dan langsung menunjuk ke sepatu hiking.</p>
+<p class="m">Tagline “Born for the Wild” adalah janji emosional: FARWILD hadir menemani kamu menjelajah alam, menghadapi tantangan, dan menikmati petualangan dengan berani.</p>
+</div></div></section>
+
+<section id="karakter"><div class="wrap">
+<h2>Karakter FARWILD</h2>
+<div class="chars">
+<div><h3>Tangguh</h3><p>Siap menghadapi beragam tantangan dalam petualangan.</p></div>
+<div><h3>Mandiri</h3><p>Semangat menjelajah dan menentukan perjalanan sendiri.</p></div>
+<div><h3>Berani</h3><p>Mendorong keluar dari zona nyaman dan mencoba hal baru.</p></div>
+<div><h3>Natural</h3><p>Dekat dengan alam, tercermin dari warna-warna bumi pada identitas visual.</p></div>
+</div></div></section>
+
+<section id="identitas" class="alt"><div class="wrap two">
+<div>
+<h2>Identitas visual</h2>
+<p>Logo FARWILD memakai simbol gunung geometris dengan garis tegas. Gunung melambangkan tantangan, perjalanan, dan pencapaian, sementara garis di dalamnya membentuk huruf F dan W.</p>
+<p class="m">Desainnya minimalis agar tetap terbaca di sepatu, label, kemasan, dan layar ponsel. Palet warna diambil dari tanah, batu, dan kabut pegunungan.</p>
+<div class="icons" style="margin-top:24px">
+<span style="width:56px;height:56px;border-radius:50%;background:#16140f;border:2px solid var(--line)"></span>
+<span style="width:56px;height:56px;border-radius:50%;background:#6b6450"></span>
+<span style="width:56px;height:56px;border-radius:50%;background:#b7a984"></span>
+<span style="width:56px;height:56px;border-radius:50%;background:#ece6d6"></span>
+</div></div>
+<div>
+<div class="logo"><i class="mk lock" role="img" aria-label="Logo FARWILD, Born for the Wild"></i></div>
+<div class="icons"><div><i class="mk icon"></i></div><div><i class="mk icon"></i></div></div>
+</div></div></section>
+
+<section><div class="wrap two">
+<div><h2>Kampanye terbaru</h2><p class="m">Step further, live bolder. Sepatu hiking untuk kamu yang selalu mencari lebih jauh dari batas.</p><a class="btn" href="#kontak" style="margin-top:12px">Shop now ›</a></div>
+<img class="poster" alt="Poster kampanye FARWILD: sepatu hiking di atas batu dengan pendaki dan pegunungan berkabut" src="assets/poster-farwild.jpg">
+</div></section>
+
+<section id="kontak" class="alt"><div class="wrap">
+<h2>Temukan FARWILD</h2>
+<div class="info">
+<div><b>Instagram</b><a href="https://instagram.com/fhna.jn" rel="noopener">@fhna.jn</a></div>
+<div><b>Toko</b>Grand Indonesia Lt 2</div>
+<div><b>Produksi</b>DKI Jakarta</div>
+</div></div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 FARWILD. Go beyond the wild.</span><span>Konsep brand: Farhana</span></div></footer>
+</body>
+</html>
